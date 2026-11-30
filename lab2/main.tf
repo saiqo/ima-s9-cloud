@@ -13,6 +13,6 @@ resource "docker_container" "main" {
 
   ports {
     external = var.container_start_port + count.index
-    internal = 80
+    internal = var.container_internal_port
   }
 }

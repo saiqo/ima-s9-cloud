@@ -23,5 +23,6 @@ module "containers" {
   container_number     = 3
   container_start_port = 3000
   container_name       = "test-web"
+  container_internal_port = "80"
 }
 ```

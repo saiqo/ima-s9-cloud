@@ -33,3 +33,9 @@ variable "container_start_port" {
   type        = number
   default     = 8000
 }
+
+variable "container_internal_port" {
+  description = "Internal port"
+  type = number
+  default = 80
+}
