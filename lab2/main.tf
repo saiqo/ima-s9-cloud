@@ -6,13 +6,19 @@ resource "docker_image" "main" {
 resource "docker_container" "main" {
   count = var.container_number
 
-  name       = format("%s-%02d", var.container_name, count.index + 1)
+  name       = local.container_names[count.index]
+  hostname   = local.container_names[count.index]
   image      = docker_image.main.image_id
   memory     = var.container_memory
   privileged = var.container_privileged
 
   ports {
     external = var.container_start_port + count.index
-    internal = var.container_internal_port
+    internal = 80
+  }
+
+  upload {
+    file    = "/usr/share/nginx/html/index.html"
+    content = "<h1>Container hostname: ${local.container_names[count.index]}</h1>\n"
   }
 }

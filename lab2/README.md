@@ -13,6 +13,10 @@
 - Turn your terraform code into a terraform module that you will commit on a github repository
 - Pair with a classmate, create a new repository and try to use the module created by them by referencing it from GitHub
 
+Bonus :
+- Pour chaque nginx container créé, afficher le hostname de votre container docker sur la page d'acceuil du server nginx
+- Mettez de la validation sur vos tf vars
+
 ### Comment utiliser le repo en tant que module : 
 ```
 module "containers" {
