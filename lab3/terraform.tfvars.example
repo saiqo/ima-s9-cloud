@@ -1,0 +1,8 @@
+aws_region          = "eu-west-3"
+vpc_id              = "vpc-xxxxxxxxxxxxxxxxx"
+subnet_id           = "subnet-xxxxxxxxxxxxxxxxx"
+ami_id              = "ami-xxxxxxxxxxxxxxxxx"
+instance_type       = "t2.micro"
+instance_name       = "lab3-nom"
+ssh_public_key_path = "~/.ssh/aws-lab3.pub"
+ssh_allowed_cidr    = "0.0.0.0/0"
